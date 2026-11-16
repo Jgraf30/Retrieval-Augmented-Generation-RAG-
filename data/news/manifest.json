@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-09T22:48:42.441414Z",
+  "generated_at": "2026-11-16T22:41:09.902344Z",
   "batches": [
     {
       "date": "2025-09-22",
@@ -6377,6 +6377,122 @@
           "saved_at": "2026-11-09",
           "files": {
             "pdf": "data/news/2026-11-09/fuserag_fusing_structure_and_evidence_into_inference_for_cost_efficient_graph_ba.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-11-16",
+      "count": 10,
+      "items": [
+        {
+          "title": "BAL: Bidirectional Autoregression in Latent Space for Learning Human Movement Representations",
+          "source": "arxiv",
+          "date": "2026-11-13T18:58:54Z",
+          "page_url": "https://arxiv.org/abs/2611.18559v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.18559v1",
+          "saved_at": "2026-11-16",
+          "files": {
+            "pdf": "data/news/2026-11-16/bal_bidirectional_autoregression_in_latent_space_for_learning_human_movement_rep.pdf"
+          }
+        },
+        {
+          "title": "Real-time simulation of scattering in $\u03c6^4$ theory: localized excitation, scalable wave packet preparation, and peak-generating artifacts",
+          "source": "arxiv",
+          "date": "2026-11-13T18:57:45Z",
+          "page_url": "https://arxiv.org/abs/2611.18552v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.18552v1",
+          "saved_at": "2026-11-16",
+          "files": {
+            "pdf": "data/news/2026-11-16/real_time_simulation_of_scattering_in_4_theory_localized_excitation_scalable_wav.pdf"
+          }
+        },
+        {
+          "title": "StreamEmbed: Real-Time Indexing from Pixels for Screenshot Retrieval",
+          "source": "arxiv",
+          "date": "2026-11-13T18:35:17Z",
+          "page_url": "https://arxiv.org/abs/2611.18516v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.18516v1",
+          "saved_at": "2026-11-16",
+          "files": {
+            "pdf": "data/news/2026-11-16/streamembed_real_time_indexing_from_pixels_for_screenshot_retrieval.pdf"
+          }
+        },
+        {
+          "title": "Parity conservation of the isotropic galaxy 4PCF in redshift space",
+          "source": "arxiv",
+          "date": "2026-11-13T18:32:52Z",
+          "page_url": "https://arxiv.org/abs/2611.18515v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.18515v1",
+          "saved_at": "2026-11-16",
+          "files": {
+            "pdf": "data/news/2026-11-16/parity_conservation_of_the_isotropic_galaxy_4pcf_in_redshift_space.pdf"
+          }
+        },
+        {
+          "title": "MeReader: An Offline, Privacy-Preserving, Progress-Aware AI Assistant for Narrative eBook Reading",
+          "source": "arxiv",
+          "date": "2026-11-13T18:29:51Z",
+          "page_url": "https://arxiv.org/abs/2611.18513v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.18513v1",
+          "saved_at": "2026-11-16",
+          "files": {
+            "pdf": "data/news/2026-11-16/mereader_an_offline_privacy_preserving_progress_aware_ai_assistant_for_narrative.pdf"
+          }
+        },
+        {
+          "title": "ARCHER: From Rationale Imitation to Executable Reasoning in Small Language Models",
+          "source": "arxiv",
+          "date": "2026-11-13T18:05:33Z",
+          "page_url": "https://arxiv.org/abs/2611.18494v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.18494v1",
+          "saved_at": "2026-11-16",
+          "files": {
+            "pdf": "data/news/2026-11-16/archer_from_rationale_imitation_to_executable_reasoning_in_small_language_models.pdf"
+          }
+        },
+        {
+          "title": "Operation-aware Multimodal Clinical Decision Support System for ICU Discharge Risk Assessment",
+          "source": "arxiv",
+          "date": "2026-11-09T06:28:58Z",
+          "page_url": "https://arxiv.org/abs/2611.11960v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.11960v1",
+          "saved_at": "2026-11-16",
+          "files": {
+            "pdf": "data/news/2026-11-16/operation_aware_multimodal_clinical_decision_support_system_for_icu_discharge_ri.pdf"
+          }
+        },
+        {
+          "title": "DarKnight: Retrieval-Guided Agentic Framework for Breaking Dark Web CAPTCHA Gates",
+          "source": "arxiv",
+          "date": "2026-10-14T09:04:50Z",
+          "page_url": "https://arxiv.org/abs/2610.19830v1",
+          "pdf_url": "https://arxiv.org/pdf/2610.19830v1",
+          "saved_at": "2026-11-16",
+          "files": {
+            "pdf": "data/news/2026-11-16/darknight_retrieval_guided_agentic_framework_for_breaking_dark_web_captcha_gates.pdf"
+          }
+        },
+        {
+          "title": "MeddeX: A Retrieval-Augmented LLaMA-3 System with Gemini Vision for Evidence-Backed Medical Report Analysis",
+          "source": "arxiv",
+          "date": "2026-09-30T13:27:05Z",
+          "page_url": "https://arxiv.org/abs/2610.20632v1",
+          "pdf_url": "https://arxiv.org/pdf/2610.20632v1",
+          "saved_at": "2026-11-16",
+          "files": {
+            "pdf": "data/news/2026-11-16/meddex_a_retrieval_augmented_llama_3_system_with_gemini_vision_for_evidence_back.pdf"
+          }
+        },
+        {
+          "title": "Bridging the Semantic-Utility Gap in Multimodal RAG via Generator-in-the-Loop Alignment",
+          "source": "arxiv",
+          "date": "2026-09-08T03:18:58Z",
+          "page_url": "https://arxiv.org/abs/2609.08188v1",
+          "pdf_url": "https://arxiv.org/pdf/2609.08188v1",
+          "saved_at": "2026-11-16",
+          "files": {
+            "pdf": "data/news/2026-11-16/bridging_the_semantic_utility_gap_in_multimodal_rag_via_generator_in_the_loop_al.pdf"
           }
         }
       ]
