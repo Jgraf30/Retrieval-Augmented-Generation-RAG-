@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-16T22:41:09.902344Z",
+  "generated_at": "2026-11-24T00:30:33.073175Z",
   "batches": [
     {
       "date": "2025-09-22",
@@ -6493,6 +6493,122 @@
           "saved_at": "2026-11-16",
           "files": {
             "pdf": "data/news/2026-11-16/bridging_the_semantic_utility_gap_in_multimodal_rag_via_generator_in_the_loop_al.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-11-24",
+      "count": 10,
+      "items": [
+        {
+          "title": "Nearly pristine gas and hard ionizing radiation one billion years after the Big Bang",
+          "source": "arxiv",
+          "date": "2026-11-20T18:57:49Z",
+          "page_url": "https://arxiv.org/abs/2611.27979v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.27979v1",
+          "saved_at": "2026-11-24",
+          "files": {
+            "pdf": "data/news/2026-11-24/nearly_pristine_gas_and_hard_ionizing_radiation_one_billion_years_after_the_big.pdf"
+          }
+        },
+        {
+          "title": "Non-penetrating World Models",
+          "source": "arxiv",
+          "date": "2026-11-20T18:44:57Z",
+          "page_url": "https://arxiv.org/abs/2611.27963v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.27963v1",
+          "saved_at": "2026-11-24",
+          "files": {
+            "pdf": "data/news/2026-11-24/non_penetrating_world_models.pdf"
+          }
+        },
+        {
+          "title": "Load-Following Dynamics of an SMR-Powered All-Electric Ship with Battery Energy Storage",
+          "source": "arxiv",
+          "date": "2026-11-20T18:30:11Z",
+          "page_url": "https://arxiv.org/abs/2611.27957v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.27957v1",
+          "saved_at": "2026-11-24",
+          "files": {
+            "pdf": "data/news/2026-11-24/load_following_dynamics_of_an_smr_powered_all_electric_ship_with_battery_energy.pdf"
+          }
+        },
+        {
+          "title": "A Microwave-Photonics Formulation of the Rydberg-Atom Receiver",
+          "source": "arxiv",
+          "date": "2026-11-20T18:16:06Z",
+          "page_url": "https://arxiv.org/abs/2611.27942v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.27942v1",
+          "saved_at": "2026-11-24",
+          "files": {
+            "pdf": "data/news/2026-11-24/a_microwave_photonics_formulation_of_the_rydberg_atom_receiver.pdf"
+          }
+        },
+        {
+          "title": "DiTraR: Diverse Scorers and Transcript-Guided Re-ranking for Video Corpus Moment Retrieval",
+          "source": "arxiv",
+          "date": "2026-11-20T18:08:03Z",
+          "page_url": "https://arxiv.org/abs/2611.27931v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.27931v1",
+          "saved_at": "2026-11-24",
+          "files": {
+            "pdf": "data/news/2026-11-24/ditrar_diverse_scorers_and_transcript_guided_re_ranking_for_video_corpus_moment.pdf"
+          }
+        },
+        {
+          "title": "Autonomous Parameter Surgery: How LLMs Implant Selective Backdoors into Language Models",
+          "source": "arxiv",
+          "date": "2026-11-20T17:57:44Z",
+          "page_url": "https://arxiv.org/abs/2611.27920v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.27920v1",
+          "saved_at": "2026-11-24",
+          "files": {
+            "pdf": "data/news/2026-11-24/autonomous_parameter_surgery_how_llms_implant_selective_backdoors_into_language.pdf"
+          }
+        },
+        {
+          "title": "RAVEN: A Self-RAG Based Agent for Threat Classification and Response",
+          "source": "arxiv",
+          "date": "2026-11-19T09:47:11Z",
+          "page_url": "https://arxiv.org/abs/2611.25832v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.25832v1",
+          "saved_at": "2026-11-24",
+          "files": {
+            "pdf": "data/news/2026-11-24/raven_a_self_rag_based_agent_for_threat_classification_and_response.pdf"
+          }
+        },
+        {
+          "title": "ALIoTh: Orchestrating Multi-Agent LLMs for Autonomous IoT Penetration Testing",
+          "source": "arxiv",
+          "date": "2026-11-19T09:31:08Z",
+          "page_url": "https://arxiv.org/abs/2611.25809v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.25809v1",
+          "saved_at": "2026-11-24",
+          "files": {
+            "pdf": "data/news/2026-11-24/alioth_orchestrating_multi_agent_llms_for_autonomous_iot_penetration_testing.pdf"
+          }
+        },
+        {
+          "title": "xTBloom: GPU Batching for High-Throughput GFN-xTB Calculations",
+          "source": "arxiv",
+          "date": "2026-11-18T17:45:11Z",
+          "page_url": "https://arxiv.org/abs/2611.24807v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.24807v1",
+          "saved_at": "2026-11-24",
+          "files": {
+            "pdf": "data/news/2026-11-24/xtbloom_gpu_batching_for_high_throughput_gfn_xtb_calculations.pdf"
+          }
+        },
+        {
+          "title": "Anveshana: A New Benchmark Dataset for Cross-Lingual Information Retrieval On English Queries and Sanskrit Documents",
+          "source": "arxiv",
+          "date": "2025-05-26T04:23:21Z",
+          "page_url": "https://arxiv.org/abs/2505.19494v1",
+          "pdf_url": "https://arxiv.org/pdf/2505.19494v1",
+          "saved_at": "2026-11-24",
+          "files": {
+            "pdf": "data/news/2026-11-24/anveshana_a_new_benchmark_dataset_for_cross_lingual_information_retrieval_on_eng.pdf"
           }
         }
       ]
