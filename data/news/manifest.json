@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-24T00:30:33.073175Z",
+  "generated_at": "2026-12-01T03:23:57.650243Z",
   "batches": [
     {
       "date": "2025-09-22",
@@ -6609,6 +6609,122 @@
           "saved_at": "2026-11-24",
           "files": {
             "pdf": "data/news/2026-11-24/anveshana_a_new_benchmark_dataset_for_cross_lingual_information_retrieval_on_eng.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "count": 10,
+      "items": [
+        {
+          "title": "STRING: A Schema-Thinking Robot Agent That Learns from Embodied Experience in a Multiphysics World",
+          "source": "arxiv",
+          "date": "2026-11-29T02:30:38Z",
+          "page_url": "https://arxiv.org/abs/2611.39251v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.39251v1",
+          "saved_at": "2026-12-01",
+          "files": {
+            "pdf": "data/news/2026-12-01/string_a_schema_thinking_robot_agent_that_learns_from_embodied_experience_in_a_m.pdf"
+          }
+        },
+        {
+          "title": "Screen2Bench: From Screen Recordings to Faithful and Verifiable Computer-Use Benchmarks",
+          "source": "arxiv",
+          "date": "2026-11-29T02:22:09Z",
+          "page_url": "https://arxiv.org/abs/2611.39246v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.39246v1",
+          "saved_at": "2026-12-01",
+          "files": {
+            "pdf": "data/news/2026-12-01/screen2bench_from_screen_recordings_to_faithful_and_verifiable_computer_use_benc.pdf"
+          }
+        },
+        {
+          "title": "Constructing Multiscale Pattern Dictionaries for Financial Time Series with a Regularized Procrustes -- DTW Divergence",
+          "source": "arxiv",
+          "date": "2026-11-29T02:18:43Z",
+          "page_url": "https://arxiv.org/abs/2611.39245v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.39245v1",
+          "saved_at": "2026-12-01",
+          "files": {
+            "pdf": "data/news/2026-12-01/constructing_multiscale_pattern_dictionaries_for_financial_time_series_with_a_re.pdf"
+          }
+        },
+        {
+          "title": "JetFUEL: A physics-informed recipe for particle cloud generation with flow matching",
+          "source": "arxiv",
+          "date": "2026-11-29T02:02:30Z",
+          "page_url": "https://arxiv.org/abs/2611.39235v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.39235v1",
+          "saved_at": "2026-12-01",
+          "files": {
+            "pdf": "data/news/2026-12-01/jetfuel_a_physics_informed_recipe_for_particle_cloud_generation_with_flow_matchi.pdf"
+          }
+        },
+        {
+          "title": "Textual Scene Mapper: Continual Scene Change Identification Under Image Disposal",
+          "source": "arxiv",
+          "date": "2026-11-29T01:42:08Z",
+          "page_url": "https://arxiv.org/abs/2611.39220v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.39220v1",
+          "saved_at": "2026-12-01",
+          "files": {
+            "pdf": "data/news/2026-12-01/textual_scene_mapper_continual_scene_change_identification_under_image_disposal.pdf"
+          }
+        },
+        {
+          "title": "Toryx Stratum: Evidence Selection for Local Multi-Document QA",
+          "source": "arxiv",
+          "date": "2026-11-29T01:19:59Z",
+          "page_url": "https://arxiv.org/abs/2611.39207v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.39207v1",
+          "saved_at": "2026-12-01",
+          "files": {
+            "pdf": "data/news/2026-12-01/toryx_stratum_evidence_selection_for_local_multi_document_qa.pdf"
+          }
+        },
+        {
+          "title": "CFA: Mitigating Forgetting in RL Post-Training with Content-Free Anchors",
+          "source": "arxiv",
+          "date": "2026-11-29T01:11:12Z",
+          "page_url": "https://arxiv.org/abs/2611.39202v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.39202v1",
+          "saved_at": "2026-12-01",
+          "files": {
+            "pdf": "data/news/2026-12-01/cfa_mitigating_forgetting_in_rl_post_training_with_content_free_anchors.pdf"
+          }
+        },
+        {
+          "title": "PoTAS: Post-hoc Tail Alignment of Similarity Scores for Embedding Compatibility with Mixed Databases",
+          "source": "arxiv",
+          "date": "2026-11-29T01:07:26Z",
+          "page_url": "https://arxiv.org/abs/2611.39198v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.39198v1",
+          "saved_at": "2026-12-01",
+          "files": {
+            "pdf": "data/news/2026-12-01/potas_post_hoc_tail_alignment_of_similarity_scores_for_embedding_compatibility_w.pdf"
+          }
+        },
+        {
+          "title": "Unjamming Deferrals: Supporting Students Through JAMN Bot, a Mobile RAG-Grounded Policy Assistant",
+          "source": "arxiv",
+          "date": "2026-11-24T09:37:55Z",
+          "page_url": "https://arxiv.org/abs/2611.32266v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.32266v1",
+          "saved_at": "2026-12-01",
+          "files": {
+            "pdf": "data/news/2026-12-01/unjamming_deferrals_supporting_students_through_jamn_bot_a_mobile_rag_grounded_p.pdf"
+          }
+        },
+        {
+          "title": "RAVEN: A Self-RAG Based Agent for Threat Classification and Response",
+          "source": "arxiv",
+          "date": "2026-11-23T10:16:34Z",
+          "page_url": "https://arxiv.org/abs/2611.25832v2",
+          "pdf_url": "https://arxiv.org/pdf/2611.25832v2",
+          "saved_at": "2026-12-01",
+          "files": {
+            "pdf": "data/news/2026-12-01/raven_a_self_rag_based_agent_for_threat_classification_and_response.pdf"
           }
         }
       ]
