@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T03:23:57.650243Z",
+  "generated_at": "2026-12-08T02:43:49.463881Z",
   "batches": [
     {
       "date": "2025-09-22",
@@ -6725,6 +6725,122 @@
           "saved_at": "2026-12-01",
           "files": {
             "pdf": "data/news/2026-12-01/raven_a_self_rag_based_agent_for_threat_classification_and_response.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "count": 10,
+      "items": [
+        {
+          "title": "Optimizing Quantum Measurement Shots",
+          "source": "arxiv",
+          "date": "2026-12-05T07:22:30Z",
+          "page_url": "https://arxiv.org/abs/2612.08644v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.08644v1",
+          "saved_at": "2026-12-08",
+          "files": {
+            "pdf": "data/news/2026-12-08/optimizing_quantum_measurement_shots.pdf"
+          }
+        },
+        {
+          "title": "Neural Collapse-Informed Initialization with Perturbation Injection in Classification-based Metric Learning",
+          "source": "arxiv",
+          "date": "2026-12-05T07:20:30Z",
+          "page_url": "https://arxiv.org/abs/2612.08641v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.08641v1",
+          "saved_at": "2026-12-08",
+          "files": {
+            "pdf": "data/news/2026-12-08/neural_collapse_informed_initialization_with_perturbation_injection_in_classific.pdf"
+          }
+        },
+        {
+          "title": "Emergence and Generalization of Neural Representations: From Learning to Unlearning",
+          "source": "arxiv",
+          "date": "2026-12-05T07:15:33Z",
+          "page_url": "https://arxiv.org/abs/2612.08638v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.08638v1",
+          "saved_at": "2026-12-08",
+          "files": {
+            "pdf": "data/news/2026-12-08/emergence_and_generalization_of_neural_representations_from_learning_to_unlearni.pdf"
+          }
+        },
+        {
+          "title": "TeamEgoWAM: A Joint World-Action Model for Egocentric Teams",
+          "source": "arxiv",
+          "date": "2026-12-05T07:11:50Z",
+          "page_url": "https://arxiv.org/abs/2612.08637v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.08637v1",
+          "saved_at": "2026-12-08",
+          "files": {
+            "pdf": "data/news/2026-12-08/teamegowam_a_joint_world_action_model_for_egocentric_teams.pdf"
+          }
+        },
+        {
+          "title": "Resolution-Aware Graph Clustering With Doppler-Consistent Temporal Recovery for Multi-Radar Automotive Tracking",
+          "source": "arxiv",
+          "date": "2026-12-05T06:49:54Z",
+          "page_url": "https://arxiv.org/abs/2612.08629v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.08629v1",
+          "saved_at": "2026-12-08",
+          "files": {
+            "pdf": "data/news/2026-12-08/resolution_aware_graph_clustering_with_doppler_consistent_temporal_recovery_for.pdf"
+          }
+        },
+        {
+          "title": "PDFxRay: A RAG-Enhanced LLM Framework for Explainable Malicious PDF Detection in Healthcare",
+          "source": "arxiv",
+          "date": "2026-12-05T05:32:52Z",
+          "page_url": "https://arxiv.org/abs/2612.08589v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.08589v1",
+          "saved_at": "2026-12-08",
+          "files": {
+            "pdf": "data/news/2026-12-08/pdfxray_a_rag_enhanced_llm_framework_for_explainable_malicious_pdf_detection_in.pdf"
+          }
+        },
+        {
+          "title": "EdgeWAM: An Efficient One-Step World Action Model for Low-Cost Edge Device Manipulation",
+          "source": "arxiv",
+          "date": "2026-12-05T05:13:52Z",
+          "page_url": "https://arxiv.org/abs/2612.08581v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.08581v1",
+          "saved_at": "2026-12-08",
+          "files": {
+            "pdf": "data/news/2026-12-08/edgewam_an_efficient_one_step_world_action_model_for_low_cost_edge_device_manipu.pdf"
+          }
+        },
+        {
+          "title": "PhySpark: Physics-Aligned Post-Training for Video World Models",
+          "source": "arxiv",
+          "date": "2026-12-05T04:55:15Z",
+          "page_url": "https://arxiv.org/abs/2612.08573v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.08573v1",
+          "saved_at": "2026-12-08",
+          "files": {
+            "pdf": "data/news/2026-12-08/physpark_physics_aligned_post_training_for_video_world_models.pdf"
+          }
+        },
+        {
+          "title": "PAGORAG: Provenance-Aware Graph RAG with Test-Time Adaptation for Telecommunications",
+          "source": "arxiv",
+          "date": "2026-12-05T04:36:28Z",
+          "page_url": "https://arxiv.org/abs/2612.08561v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.08561v1",
+          "saved_at": "2026-12-08",
+          "files": {
+            "pdf": "data/news/2026-12-08/pagorag_provenance_aware_graph_rag_with_test_time_adaptation_for_telecommunicati.pdf"
+          }
+        },
+        {
+          "title": "Ontology-RAG: Zero-LLM-Index Subject-Document Ontologies and Receiver-Typed VirtualSet Traversal for Multi-Hop Reasoning",
+          "source": "arxiv",
+          "date": "2026-12-03T10:18:10Z",
+          "page_url": "https://arxiv.org/abs/2612.05414v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.05414v1",
+          "saved_at": "2026-12-08",
+          "files": {
+            "pdf": "data/news/2026-12-08/ontology_rag_zero_llm_index_subject_document_ontologies_and_receiver_typed_virtu.pdf"
           }
         }
       ]
