@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T02:43:49.463881Z",
+  "generated_at": "2026-12-15T10:27:39.504014Z",
   "batches": [
     {
       "date": "2025-09-22",
@@ -6841,6 +6841,122 @@
           "saved_at": "2026-12-08",
           "files": {
             "pdf": "data/news/2026-12-08/ontology_rag_zero_llm_index_subject_document_ontologies_and_receiver_typed_virtu.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "count": 10,
+      "items": [
+        {
+          "title": "PRIORA: Integrating Multimodal Reasoning and Learned Action Priors for Generalist Robot Manipulation",
+          "source": "arxiv",
+          "date": "2026-12-14T18:57:45Z",
+          "page_url": "https://arxiv.org/abs/2612.22936v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.22936v1",
+          "saved_at": "2026-12-15",
+          "files": {
+            "pdf": "data/news/2026-12-15/priora_integrating_multimodal_reasoning_and_learned_action_priors_for_generalist.pdf"
+          }
+        },
+        {
+          "title": "From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo",
+          "source": "arxiv",
+          "date": "2026-12-14T18:57:06Z",
+          "page_url": "https://arxiv.org/abs/2612.22933v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.22933v1",
+          "saved_at": "2026-12-15",
+          "files": {
+            "pdf": "data/news/2026-12-15/from_zero_to_evolved_autonomous_model_development_for_self_improvement_with_zevo.pdf"
+          }
+        },
+        {
+          "title": "FiGen: Fine-Grained Generation for Interaction-Enhanced Pre-Ranking in Short-Video Search",
+          "source": "arxiv",
+          "date": "2026-12-14T18:57:03Z",
+          "page_url": "https://arxiv.org/abs/2612.22932v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.22932v1",
+          "saved_at": "2026-12-15",
+          "files": {
+            "pdf": "data/news/2026-12-15/figen_fine_grained_generation_for_interaction_enhanced_pre_ranking_in_short_vide.pdf"
+          }
+        },
+        {
+          "title": "GenMap: Scaling Feed-Forward 3D Reconstruction with Video Generative Priors",
+          "source": "arxiv",
+          "date": "2026-12-14T18:55:41Z",
+          "page_url": "https://arxiv.org/abs/2612.22925v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.22925v1",
+          "saved_at": "2026-12-15",
+          "files": {
+            "pdf": "data/news/2026-12-15/genmap_scaling_feed_forward_3d_reconstruction_with_video_generative_priors.pdf"
+          }
+        },
+        {
+          "title": "Physics-Factorized Design Representations for Robust Topology Optimization",
+          "source": "arxiv",
+          "date": "2026-12-14T18:44:21Z",
+          "page_url": "https://arxiv.org/abs/2612.22890v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.22890v1",
+          "saved_at": "2026-12-15",
+          "files": {
+            "pdf": "data/news/2026-12-15/physics_factorized_design_representations_for_robust_topology_optimization.pdf"
+          }
+        },
+        {
+          "title": "Automated Arabic Employment Contract Compliance Review under the Saudi Labor Law: The AraEmpCont Dataset and a Comparison of Fine-Tuning, RAG, and Hybrid LLM Approaches",
+          "source": "arxiv",
+          "date": "2026-12-09T12:56:23Z",
+          "page_url": "https://arxiv.org/abs/2612.14920v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.14920v1",
+          "saved_at": "2026-12-15",
+          "files": {
+            "pdf": "data/news/2026-12-15/automated_arabic_employment_contract_compliance_review_under_the_saudi_labor_law.pdf"
+          }
+        },
+        {
+          "title": "Hardware Hallucinations: When Code Agents Fabricate Hardware Facts",
+          "source": "arxiv",
+          "date": "2026-12-09T07:37:17Z",
+          "page_url": "https://arxiv.org/abs/2612.19170v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.19170v1",
+          "saved_at": "2026-12-15",
+          "files": {
+            "pdf": "data/news/2026-12-15/hardware_hallucinations_when_code_agents_fabricate_hardware_facts.pdf"
+          }
+        },
+        {
+          "title": "Living, Governed Agent Memory in PostgreSQL (post-graph-rag) - Continuous-Time Decaying Signals, Concept Overlays, and Self-Auditing Ontologies",
+          "source": "arxiv",
+          "date": "2026-12-08T23:36:31Z",
+          "page_url": "https://arxiv.org/abs/2612.14093v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.14093v1",
+          "saved_at": "2026-12-15",
+          "files": {
+            "pdf": "data/news/2026-12-15/living_governed_agent_memory_in_postgresql_post_graph_rag_continuous_time_decayi.pdf"
+          }
+        },
+        {
+          "title": "SLED: Evaluating LLMs as Answerers and Judges for Low-Resource Domain-Specific Legal QAs",
+          "source": "arxiv",
+          "date": "2026-11-30T20:47:46Z",
+          "page_url": "https://arxiv.org/abs/2612.00337v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.00337v1",
+          "saved_at": "2026-12-15",
+          "files": {
+            "pdf": "data/news/2026-12-15/sled_evaluating_llms_as_answerers_and_judges_for_low_resource_domain_specific_le.pdf"
+          }
+        },
+        {
+          "title": "ALIoTh: Orchestrating Multi-Agent LLMs for Autonomous IoT Penetration Testing",
+          "source": "arxiv",
+          "date": "2026-11-23T10:13:04Z",
+          "page_url": "https://arxiv.org/abs/2611.25809v2",
+          "pdf_url": "https://arxiv.org/pdf/2611.25809v2",
+          "saved_at": "2026-12-15",
+          "files": {
+            "pdf": "data/news/2026-12-15/alioth_orchestrating_multi_agent_llms_for_autonomous_iot_penetration_testing.pdf"
           }
         }
       ]
