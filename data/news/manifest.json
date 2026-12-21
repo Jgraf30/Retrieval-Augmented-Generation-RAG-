@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T10:27:39.504014Z",
+  "generated_at": "2026-12-21T21:24:00.597498Z",
   "batches": [
     {
       "date": "2025-09-22",
@@ -6957,6 +6957,122 @@
           "saved_at": "2026-12-15",
           "files": {
             "pdf": "data/news/2026-12-15/alioth_orchestrating_multi_agent_llms_for_autonomous_iot_penetration_testing.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "count": 10,
+      "items": [
+        {
+          "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
+          "source": "arxiv",
+          "date": "2026-12-18T18:53:37Z",
+          "page_url": "https://arxiv.org/abs/2612.31345v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.31345v1",
+          "saved_at": "2026-12-21",
+          "files": {
+            "pdf": "data/news/2026-12-21/aurorua_training_vlms_into_open_source_robot_use_agents_with_reflective_fine_tun.pdf"
+          }
+        },
+        {
+          "title": "FrameSig-MMD: an SE(3) signature kernel distributional metric for protein backbones",
+          "source": "arxiv",
+          "date": "2026-12-18T18:49:39Z",
+          "page_url": "https://arxiv.org/abs/2612.31333v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.31333v1",
+          "saved_at": "2026-12-21",
+          "files": {
+            "pdf": "data/news/2026-12-21/framesig_mmd_an_se_3_signature_kernel_distributional_metric_for_protein_backbone.pdf"
+          }
+        },
+        {
+          "title": "Two Resource Thresholds for Entanglement in Collective Atomic Dark States",
+          "source": "arxiv",
+          "date": "2026-12-18T18:44:26Z",
+          "page_url": "https://arxiv.org/abs/2612.31320v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.31320v1",
+          "saved_at": "2026-12-21",
+          "files": {
+            "pdf": "data/news/2026-12-21/two_resource_thresholds_for_entanglement_in_collective_atomic_dark_states.pdf"
+          }
+        },
+        {
+          "title": "Zone-wise Free-Form Deformation and Orthogonal Autoencoders for Local Reduced-Order Modelling of Multi-Zone Parametrised Geometries: A Kernel Ridge Regression Comparison",
+          "source": "arxiv",
+          "date": "2026-12-18T18:32:35Z",
+          "page_url": "https://arxiv.org/abs/2612.31296v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.31296v1",
+          "saved_at": "2026-12-21",
+          "files": {
+            "pdf": "data/news/2026-12-21/zone_wise_free_form_deformation_and_orthogonal_autoencoders_for_local_reduced_or.pdf"
+          }
+        },
+        {
+          "title": "Training-Free Speedup for Retrieval-Augmented Generation with Staged Parallel Speculation",
+          "source": "arxiv",
+          "date": "2026-12-18T14:15:41Z",
+          "page_url": "https://arxiv.org/abs/2612.30830v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.30830v1",
+          "saved_at": "2026-12-21",
+          "files": {
+            "pdf": "data/news/2026-12-21/training_free_speedup_for_retrieval_augmented_generation_with_staged_parallel_sp.pdf"
+          }
+        },
+        {
+          "title": "Sentence Filtering for Adaptive Retrieval-Augmented Generation in Multi-Hop Question Answering",
+          "source": "arxiv",
+          "date": "2026-12-15T22:36:58Z",
+          "page_url": "https://arxiv.org/abs/2612.25581v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.25581v1",
+          "saved_at": "2026-12-21",
+          "files": {
+            "pdf": "data/news/2026-12-21/sentence_filtering_for_adaptive_retrieval_augmented_generation_in_multi_hop_ques.pdf"
+          }
+        },
+        {
+          "title": "Hardware Hallucinations: When Code Agents Fabricate Hardware Facts",
+          "source": "arxiv",
+          "date": "2026-12-18T02:52:39Z",
+          "page_url": "https://arxiv.org/abs/2612.19170v2",
+          "pdf_url": "https://arxiv.org/pdf/2612.19170v2",
+          "saved_at": "2026-12-21",
+          "files": {
+            "pdf": "data/news/2026-12-21/hardware_hallucinations_when_code_agents_fabricate_hardware_facts.pdf"
+          }
+        },
+        {
+          "title": "Ontology-RAG: Zero-LLM-Index Subject-Document Ontologies and Receiver-Typed VirtualSet Traversal for Multi-Hop Reasoning",
+          "source": "arxiv",
+          "date": "2026-12-14T23:53:09Z",
+          "page_url": "https://arxiv.org/abs/2612.05414v2",
+          "pdf_url": "https://arxiv.org/pdf/2612.05414v2",
+          "saved_at": "2026-12-21",
+          "files": {
+            "pdf": "data/news/2026-12-21/ontology_rag_zero_llm_index_subject_document_ontologies_and_receiver_typed_virtu.pdf"
+          }
+        },
+        {
+          "title": "Flexible quantum error correction in silicon",
+          "source": "arxiv",
+          "date": "2026-12-18T18:53:17Z",
+          "page_url": "https://arxiv.org/abs/2612.31343v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.31343v1",
+          "saved_at": "2026-12-21",
+          "files": {
+            "pdf": "data/news/2026-12-21/flexible_quantum_error_correction_in_silicon.pdf"
+          }
+        },
+        {
+          "title": "Hardware-Aware Language Model Quantization for a Many-Core AI Inference Accelerator",
+          "source": "arxiv",
+          "date": "2026-12-18T16:39:06Z",
+          "page_url": "https://arxiv.org/abs/2612.31117v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.31117v1",
+          "saved_at": "2026-12-21",
+          "files": {
+            "pdf": "data/news/2026-12-21/hardware_aware_language_model_quantization_for_a_many_core_ai_inference_accelera.pdf"
           }
         }
       ]
