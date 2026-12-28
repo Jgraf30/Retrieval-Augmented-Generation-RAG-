@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T21:24:00.597498Z",
+  "generated_at": "2026-12-28T23:08:23.144958Z",
   "batches": [
     {
       "date": "2025-09-22",
@@ -7073,6 +7073,122 @@
           "saved_at": "2026-12-21",
           "files": {
             "pdf": "data/news/2026-12-21/hardware_aware_language_model_quantization_for_a_many_core_ai_inference_accelera.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "count": 10,
+      "items": [
+        {
+          "title": "Nonlinearity-induced active cooling",
+          "source": "arxiv",
+          "date": "2026-12-24T18:59:09Z",
+          "page_url": "https://arxiv.org/abs/2612.41444v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.41444v1",
+          "saved_at": "2026-12-28",
+          "files": {
+            "pdf": "data/news/2026-12-28/nonlinearity_induced_active_cooling.pdf"
+          }
+        },
+        {
+          "title": "Can Video Models Retake Dynamic Scenes from Extreme Viewpoints?",
+          "source": "arxiv",
+          "date": "2026-12-24T18:58:34Z",
+          "page_url": "https://arxiv.org/abs/2612.41441v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.41441v1",
+          "saved_at": "2026-12-28",
+          "files": {
+            "pdf": "data/news/2026-12-28/can_video_models_retake_dynamic_scenes_from_extreme_viewpoints.pdf"
+          }
+        },
+        {
+          "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+          "source": "arxiv",
+          "date": "2026-12-24T18:58:11Z",
+          "page_url": "https://arxiv.org/abs/2612.41437v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.41437v1",
+          "saved_at": "2026-12-28",
+          "files": {
+            "pdf": "data/news/2026-12-28/rua_r1_scaling_reinforcement_learning_across_heterogeneous_simulators_for_robot.pdf"
+          }
+        },
+        {
+          "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
+          "source": "arxiv",
+          "date": "2026-12-24T18:57:07Z",
+          "page_url": "https://arxiv.org/abs/2612.41435v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.41435v1",
+          "saved_at": "2026-12-28",
+          "files": {
+            "pdf": "data/news/2026-12-28/ramulus_a_multi_agent_system_for_sustained_research_from_first_idea_to_closure.pdf"
+          }
+        },
+        {
+          "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+          "source": "arxiv",
+          "date": "2026-12-24T18:56:31Z",
+          "page_url": "https://arxiv.org/abs/2612.41432v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.41432v1",
+          "saved_at": "2026-12-28",
+          "files": {
+            "pdf": "data/news/2026-12-28/looped_weight_space_programming_llm_written_transformers_for_long_algorithmic_re.pdf"
+          }
+        },
+        {
+          "title": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution",
+          "source": "arxiv",
+          "date": "2026-12-24T18:55:17Z",
+          "page_url": "https://arxiv.org/abs/2612.41428v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.41428v1",
+          "saved_at": "2026-12-28",
+          "files": {
+            "pdf": "data/news/2026-12-28/mo_gepa_pareto_aware_multi_objective_search_in_reflective_text_evolution.pdf"
+          }
+        },
+        {
+          "title": "Eikonals, Saddles and Observables",
+          "source": "arxiv",
+          "date": "2026-12-24T18:55:15Z",
+          "page_url": "https://arxiv.org/abs/2612.41427v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.41427v1",
+          "saved_at": "2026-12-28",
+          "files": {
+            "pdf": "data/news/2026-12-28/eikonals_saddles_and_observables.pdf"
+          }
+        },
+        {
+          "title": "At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases",
+          "source": "arxiv",
+          "date": "2026-12-24T18:54:27Z",
+          "page_url": "https://arxiv.org/abs/2612.41423v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.41423v1",
+          "saved_at": "2026-12-28",
+          "files": {
+            "pdf": "data/news/2026-12-28/at_the_edge_of_medical_understanding_benchmark_for_prediction_and_insight_genera.pdf"
+          }
+        },
+        {
+          "title": "BioBot: An AI-Powered, Retrieval-Augmented Question-Answering System for Evidence-Grounded Biomedical Learning",
+          "source": "arxiv",
+          "date": "2026-12-23T14:40:28Z",
+          "page_url": "https://arxiv.org/abs/2612.39217v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.39217v1",
+          "saved_at": "2026-12-28",
+          "files": {
+            "pdf": "data/news/2026-12-28/biobot_an_ai_powered_retrieval_augmented_question_answering_system_for_evidence.pdf"
+          }
+        },
+        {
+          "title": "Causal Hypergraph Memory for Self-Evolving Multimodal Multilingual Agentic RAG",
+          "source": "arxiv",
+          "date": "2026-12-23T13:21:44Z",
+          "page_url": "https://arxiv.org/abs/2612.39079v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.39079v1",
+          "saved_at": "2026-12-28",
+          "files": {
+            "pdf": "data/news/2026-12-28/causal_hypergraph_memory_for_self_evolving_multimodal_multilingual_agentic_rag.pdf"
           }
         }
       ]
